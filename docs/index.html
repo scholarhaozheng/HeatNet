@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112c29">
+  <title>HeatNet · Cycling networks under heat stress</title>
+  <meta name="description" content="HeatNet studies urban heat, cycling-network connectivity, destination access and cooling interventions across 23 European cities.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="HeatNet home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>Heat<span>Net</span></a>
+    <nav aria-label="Main navigation"><a href="#overview">Overview</a><a href="#framework">Framework</a><a href="#workflow">Methods</a><a href="#adaptation">Adaptation</a></nav>
+    <span class="header-project">Hao Zheng</span>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow light"><span class="small-rule" aria-hidden="true"></span>Urban climate &amp; cycling networks</p>
+          <h1 id="hero-title"><span>Cycling networks</span><em>under heat stress.</em></h1>
+          <p class="hero-description">HeatNet examines how local heat exposure affects cycling-network connectivity, access to destinations and the benefits of urban cooling.</p>
+          <div class="hero-actions"><a class="button button-accent" href="#workflow">Study methods</a><a class="button button-quiet" href="#framework">Research framework</a></div>
+          <div class="project-signature"><span class="signature-line" aria-hidden="true"></span>A research project by Hao Zheng</div>
+        </div>
+        <figure class="network-figure" data-view="heat">
+          <div class="figure-topline"><span>Urban heat and connectivity</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M5.6 18.4 18.4 5.6"/></svg></div>
+          <svg class="city-network" viewBox="0 0 600 470" role="img" aria-labelledby="network-title network-description">
+            <title id="network-title">Cycling-network schematic</title>
+            <desc id="network-description">Schematic streets showing thermal conditions and network connections.</desc>
+            <defs>
+              <pattern id="dot-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#54756c" opacity=".25"/></pattern>
+              <radialGradient id="heat-glow"><stop offset="0" stop-color="#f3975c" stop-opacity=".38"/><stop offset="1" stop-color="#f3975c" stop-opacity="0"/></radialGradient>
+              <radialGradient id="cool-glow"><stop offset="0" stop-color="#86c5a5" stop-opacity=".18"/><stop offset="1" stop-color="#86c5a5" stop-opacity="0"/></radialGradient>
+              <linearGradient id="river-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#345f58"/><stop offset="1" stop-color="#244941"/></linearGradient>
+            </defs>
+            <rect x="0" y="0" width="600" height="470" fill="url(#dot-grid)"/>
+            <circle class="heat-atmosphere" cx="365" cy="172" r="190" fill="url(#heat-glow)"/>
+            <circle cx="157" cy="319" r="165" fill="url(#cool-glow)"/>
+            <path class="river" d="M-20 370C85 395 115 255 222 292S347 414 405 333 483 278 620 300" fill="none" stroke="url(#river-fill)" stroke-width="29"/>
+            <g class="city-blocks" fill="#315047" stroke="#477063" stroke-width=".7" opacity=".68">
+              <path d="m70 80 67-9 8 50-58 14zM159 70l68-9 11 48-66 11zM250 64l62 8-2 38-58-1zM335 76l62 13-12 39-55-11zM418 99l56 27-20 31-55-19zM491 147l45 35-26 31-42-35z"/>
+              <path d="m85 157 62-15 11 56-57 23zM177 140l60-12 13 54-68 13zM260 128l48 3 1 57-40-3zM331 138l45 7-8 52-40-5zM397 160l46 20-20 42-40-13zM461 195l42 29-21 42-46-28z"/>
+              <path d="m104 244 58-23 15 39-53 28zM192 218l62-17 12 52-60 12zM284 211l54 8-13 54-40-12zM359 223l50 16-28 51-41-15zM433 260l40 25-14 28-46-15zM496 269l37 13 8 53-52-11z"/>
+              <path d="m76 329 38-17 24 37-37 32zM140 306l40-22 32 34-43 39zM194 347l37-39 36 29-21 42zM274 355l36-40 40 23-30 47zM348 373l29-27 35 15-14 33zM425 362l25-27 49 15-13 39z"/>
+            </g>
+            <g class="street-base" fill="none" stroke="#678376" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M47 71 157 50 244 43 327 57 409 77 487 116 558 171M52 149 164 128 247 117 320 124 390 144 460 172 531 223M78 235 174 207 263 191 319 206 375 211 434 245 495 278 557 300M85 303 186 273 278 281 334 300 397 324 475 337 550 359M101 398 157 366 218 392 267 403 328 405 412 413 499 405"/>
+              <path d="M50 62 65 155 85 230 103 294 119 346 148 393M146 42 163 129 174 207 187 273 220 332 218 392M237 34 247 117 263 191 277 280 277 340 267 403M328 44 320 124 319 206 334 300 366 347 328 405M411 63 390 144 375 211 397 324 412 413M495 102 460 172 434 245 475 337 499 405M561 159 531 223 495 278 550 359"/>
+              <path d="m164 128 99 63 112 20 100 126M65 155l109 52 103 73 120 44M247 117l143 27 44 101M103 294l84-21 147 27"/>
+            </g>
+            <g class="connection-lines" fill="none" stroke="#a3d5a5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M85 230 174 207 263 191 319 206 375 211 434 245 495 278"/>
+              <path d="M163 129 174 207 187 273 220 332M247 117 263 191 277 280 334 300 397 324 475 337M319 206 320 124 390 144M375 211 390 144 460 172"/>
+            </g>
+            <g class="heat-lines" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path stroke="#f3a46c" stroke-width="5.4" d="M263 191 319 206 375 211 434 245M247 117 320 124 390 144 460 172M319 206 320 124M375 211 390 144"/>
+              <path stroke="#d37650" stroke-width="4.3" d="M327 57 409 77 487 116M390 144 409 77M460 172 487 116M434 245 460 172"/>
+              <path stroke="#ddad74" stroke-width="4.3" d="M263 191 247 117 244 43M263 191 277 280 334 300M375 211 397 324M434 245 495 278"/>
+            </g>
+            <g class="network-nodes" stroke="#16332d" stroke-width="3">
+              <circle cx="174" cy="207" r="8" fill="#c5e7b7"/><circle cx="263" cy="191" r="9" fill="#e9b97d"/><circle cx="375" cy="211" r="9" fill="#f6b580"/><circle cx="397" cy="324" r="8" fill="#c5e7b7"/><circle cx="220" cy="332" r="7" fill="#c5e7b7"/>
+            </g>
+            <g class="figure-callout"><path d="m173 207-31-34H47"/><circle cx="173" cy="207" r="15"/><text x="47" y="160">CONNECTIONS</text></g>
+            <g class="figure-callout heat-callout"><path d="m376 211 56-19h112"/><circle cx="376" cy="211" r="16"/><text x="448" y="181">URBAN HEAT</text></g>
+            <g class="north-mark" fill="none" stroke="#829b8f" stroke-width="1"><path d="M550 49v31m-5-20 5-11 5 11"/><circle cx="550" cy="65" r="23"/></g>
+          </svg>
+          <div class="figure-controls" role="group" aria-label="Network layers">
+            <button type="button" data-mode="heat" aria-pressed="true"><span class="control-dot warm" aria-hidden="true"></span><span>Thermal conditions</span></button>
+            <button type="button" data-mode="network" aria-pressed="false"><span class="control-dot cool" aria-hidden="true"></span><span>Network connections</span></button>
+          </div>
+          <figcaption><span>Schematic street network</span></figcaption>
+        </figure>
+      </div>
+      <div class="hero-stats" aria-label="Study design at a glance"><div><strong>23 cities</strong><span>European cycling networks</span></div><div><strong>2024</strong><span>Weather conditions</span></div><div><strong>5 stages</strong><span>Weather to network service</span></div><div><strong>4 thresholds</strong><span>UTCI heat-stress scenarios</span></div></div>
+    </section>
+
+    <div class="reading-layout">
+      <aside class="page-index" aria-label="On this page">
+        <p>Contents</p>
+        <nav aria-label="Section navigation">
+          <a href="#overview" aria-current="true">Research question</a><a href="#framework">Research framework</a><a href="#utci">Why UTCI?</a><a href="#workflow">Five-stage workflow</a>
+          <a class="sub-link" href="#dates">Study dates</a><a class="sub-link" href="#thermal">Local thermal model</a><a class="sub-link" href="#roads">Road–time table</a><a class="sub-link" href="#networks">Threshold networks</a><a class="sub-link" href="#service">Network service</a>
+          <a href="#adaptation">Cooling &amp; adaptation</a><a href="#project">Project &amp; references</a>
+        </nav>
+        <a class="framework-index-link" href="assets/heatnet-framework.svg" target="_blank" rel="noopener">Open framework figure</a>
+      </aside>
+      <div class="content-body">
+        <section class="content-section" id="overview" aria-labelledby="overview-title">
+          <p class="eyebrow">Research question</p>
+          <h2 id="overview-title">Heat exposure and<br><em>cycling accessibility.</em></h2>
+          <p class="lead">How does heat stress affect cycling connectivity and destination access, and where can cooling interventions improve them?</p>
+          <p class="body-copy">HeatNet examines low-traffic-stress cycling networks across 23 European cities using 2024 weather. Local thermal conditions are translated into road-level exposure, then into network scenarios that connect heat stress with the destinations and routes a cycling network can provide.</p>
+          <div class="research-questions"><article><h3>What remains connected?</h3><p>Examine changes in network connectivity when roads are constrained by thermal conditions.</p></article><article><h3>What remains reachable?</h3><p>Evaluate population-weighted destination access, route availability and detour.</p></article><article><h3>Where could cooling help?</h3><p>Recalculate thermal and network effects for a feasible cooling plan with fixed locations.</p></article></div>
+          <div class="design-note"><span>Thermal-stress scenarios</span><p>UTCI thresholds describe thermal stress for a reference person. They do not estimate cyclist behaviour or define safety limits.</p></div>
+        </section>
+
+        <section class="content-section framework-section" id="framework" aria-labelledby="framework-title">
+          <p class="eyebrow">Research framework</p>
+          <div class="framework-heading"><div><h2 id="framework-title">From heat exposure<br><em>to network service.</em></h2><p>Local thermal conditions are aggregated to roads and used to assess network service. Cooling interventions modify urban form before thermal conditions and network effects are recalculated.</p></div></div>
+          <figure class="framework-frame">
+            <div class="framework-canvas">
+              <button class="framework-image" type="button" data-open-framework aria-label="Enlarge the HeatNet research framework"><picture><source media="(max-width: 700px)" srcset="assets/heatnet-framework-mobile.svg" width="600" height="2000"><img src="assets/heatnet-framework.svg" width="1440" height="1040" alt="Conceptual HeatNet framework: screen study dates, model local heat, aggregate grid UTCI to roads, construct threshold networks and evaluate connectivity, access and routes. A fixed cooling plan updates urban form before stages two to five are repeated." loading="lazy"></picture></button>
+            </div>
+            <figcaption><span>HeatNet research framework</span><button type="button" data-open-framework>Enlarge figure</button></figcaption>
+          </figure>
+        </section>
+
+        <section class="content-section" id="utci" aria-labelledby="utci-title">
+          <p class="eyebrow">Thermal perspective</p><h2 id="utci-title">Why the Universal<br><em>Thermal Climate Index?</em></h2>
+          <p class="lead">UTCI brings air temperature, humidity, wind and radiation together on an equivalent thermal-stress scale.</p>
+          <div class="research-questions"><article><h3>Human heat stress</h3><p>A common scale expresses the combined thermal effect of weather on a reference person. Land surface temperature (LST) describes the temperature of a surface.</p></article><article><h3>Shade and interventions</h3><p>Locally modelled mean radiant temperature links sun–shade differences and canopy or material changes to heat stress.</p></article><article><h3>Comparable classes</h3><p>Established Copernicus heat-stress classes support comparison across cities without study-specific score weights.</p></article></div>
+          <div class="metric-definition"><div><h4>UTCI · Universal Thermal Climate Index</h4><p>The equivalent air temperature of a reference environment producing the same physiological response.</p></div><div><h4>MRT · Mean radiant temperature</h4><p>The equivalent temperature of the radiation field, combining effective shortwave and longwave contributions.</p></div></div>
+          <p class="body-copy">Buildings and canopies shape the local radiation field. Surface temperatures are modelled; LST does not drive or calibrate the UTCI calculation.</p>
+        </section>
+
+        <section class="content-section" id="workflow" aria-labelledby="workflow-title">
+          <p class="eyebrow">Methods</p><h2 id="workflow-title">Study design</h2>
+          <p class="body-copy">Weather and urban form feed the local thermal model. A road–time UTCI table connects the thermal calculation with network and policy analysis.</p>
+          <nav class="flow-grid" aria-label="Five stages of the workflow"><a href="#dates"><small>STAGE 1</small><strong>Screen dates</strong><span>ERA5-HEAT background UTCI</span></a><a href="#thermal"><small>STAGE 2</small><strong>Model local heat</strong><span>Radiation, MRT and grid UTCI</span></a><a href="#roads"><small>STAGE 3</small><strong>Build the road table</strong><span>Length-weighted road UTCI</span></a><a href="#networks"><small>STAGE 4</small><strong>Build networks</strong><span>Four thermal thresholds</span></a><a href="#service"><small>STAGE 5</small><strong>Evaluate service</strong><span>Connectivity, access and routes</span></a></nav>
+
+          <article class="stage" id="dates" aria-labelledby="dates-title">
+            <div class="stage-label"><span class="stage-number">1</span>Inputs &amp; dates</div><div class="stage-title"><h3 id="dates-title">Screen study dates</h3></div>
+            <p>Use hourly ERA5-HEAT background UTCI and local calendar dates. The main candidate-date screen retains city-days whose daily maximum background UTCI exceeds 26°C, with limited checks on non-selected dates.</p>
+            <div class="equation"><div class="equation-heading">Candidate-date screen</div><div class="math-display" role="math" aria-label="Maximum background UTCI over all hours in local calendar day d is greater than 26 degrees Celsius">max<sub>t ∈ local day d</sub> U<sub>background</sub>(c, t) &gt; 26°C</div><p class="equation-caption"><i>c</i> identifies the city, <i>d</i> the local calendar day and <i>t</i> an hourly timestamp.</p></div>
+            <div class="stage-output"><span>Output</span><strong>Selected study dates</strong><p>Background UTCI selects dates; local modelling distinguishes roads.</p></div>
+          </article>
+
+          <article class="stage" id="thermal" aria-labelledby="thermal-title">
+            <div class="stage-label"><span class="stage-number">2</span>Local thermal modelling</div><div class="stage-title"><h3 id="thermal-title">Local radiation and thermal stress</h3></div>
+            <div class="two-columns"><div><h4>Weather</h4><ul class="compact-list"><li>ERA5 air temperature and humidity.</li><li>10 m wind and total shortwave radiation.</li><li>Pressure, time and location.</li></ul></div><div><h4>Urban form</h4><ul class="compact-list"><li>Roads, buildings and terrain.</li><li>Canopy top and base, tree height and tree-cover density.</li><li>Surface types and material properties.</li></ul></div></div>
+            <p>Weather and spatial inputs are aligned on a <strong>2 m model grid</strong>. Visibility geometry is reused while urban form remains unchanged. The local radiation calculation accounts for shading, visibility, material properties and modelled surface states.</p>
+            <div class="radiation-flow"><div><span>Shortwave</span><strong>Direct + diffuse + reflected</strong><p>Sunlight, sky and reflected radiation</p></div><div><span>Longwave</span><strong>Sky + surrounding surfaces</strong><p>Thermal radiation in the local environment</p></div><div class="radiation-output"><span>Combined field</span><strong>Mean radiant temperature</strong><p>The radiation input to UTCI</p></div></div>
+            <div class="equation"><div class="equation-heading">Standard UTCI conversion</div><div class="math-display" role="math" aria-label="UTCI at road position x and study time t equals the standard UTCI function of air temperature, relative humidity, 10 metre wind and mean radiant temperature">UTCI(x, t) = f<sub>UTCI</sub>(T<sub>a</sub>, RH, v<sub>10</sub>, T<sub>mrt</sub>(x, t))</div><p class="equation-caption">The standard function f<sub>UTCI</sub> is fixed. Urban form enters through locally modelled MRT.</p></div>
+            <div class="equation"><div class="equation-heading">Radiation to mean radiant temperature</div><div class="math-display" role="math" aria-label="Mean radiant temperature equals the fourth root of alpha p times effective shortwave plus epsilon p times effective longwave, divided by epsilon p times the Stefan Boltzmann constant, minus 273.15">T<sub>mrt</sub>(x, t) = [<span class="fraction"><span>α<sub>p</sub>K<sub>eff</sub> + ε<sub>p</sub>L<sub>eff</sub></span><span>ε<sub>p</sub>σ</span></span>]<sup>1/4</sup> − 273.15</div><p class="equation-caption">Effective radiation includes directional and human-body geometry weights. UTCI and MRT are expressed in °C; radiation terms are expressed in W m<sup>−2</sup>.</p></div>
+            <dl class="definition-list"><div><dt>x, t</dt><dd>Road position and study time.</dd></div><div><dt>T<sub>a</sub>, RH, v<sub>10</sub></dt><dd>Air temperature, relative humidity and 10 m wind speed.</dd></div><div><dt>K<sub>eff</sub></dt><dd>Effective direct, diffuse and reflected shortwave radiation: K<sub>dir</sub> + K<sub>dif</sub> + K<sub>ref</sub>.</dd></div><div><dt>L<sub>eff</sub></dt><dd>Effective sky and surrounding-surface longwave radiation: L<sub>sky</sub> + L<sub>surf</sub>.</dd></div><div><dt>α<sub>p</sub>, ε<sub>p</sub></dt><dd>Human absorption and emission parameters.</dd></div><div><dt>σ</dt><dd>Stefan–Boltzmann constant.</dd></div></dl>
+            <details class="equation-details"><summary>Expanded radiation-to-UTCI expression</summary><div class="math-display" role="math" aria-label="Expanded standard UTCI formula using direct, diffuse and reflected shortwave radiation plus sky and surrounding-surface longwave radiation">UTCI(x, t) = f<sub>UTCI</sub> (T<sub>a</sub>, RH, v<sub>10</sub>, [<span class="fraction"><span>α<sub>p</sub>(K<sub>dir</sub> + K<sub>dif</sub> + K<sub>ref</sub>) + ε<sub>p</sub>(L<sub>sky</sub> + L<sub>surf</sub>)</span><span>ε<sub>p</sub>σ</span></span>]<sup>1/4</sup> − 273.15)</div></details>
+            <div class="stage-output"><span>Output</span><strong>Grid UTCI by study time</strong><p>Local differences in shade and radiation are carried into the thermal-stress calculation.</p></div>
+          </article>
+
+          <article class="stage" id="roads" aria-labelledby="roads-title">
+            <div class="stage-label"><span class="stage-number">3</span>Road-level aggregation</div><div class="stage-title"><h3 id="roads-title">Road-level thermal exposure</h3></div>
+            <p>Divide each road into segments no longer than 10 m and read grid UTCI at segment midpoints. Compute a length-weighted mean over valid samples, and store the coverage alongside every road–time value.</p>
+            <div class="road-sampling" role="img" aria-label="Conceptual road sampling: four segment midpoints represent lengths along a road"><span class="sampling-label">Segment midpoints</span><div class="sample-road"><i><span>U<sub>1</sub></span></i><i><span>U<sub>2</sub></span></i><i><span>U<sub>3</sub></span></i><i><span>U<sub>4</sub></span></i></div><span class="sampling-caption">Segments ≤10 m · length-weighted aggregation</span></div>
+            <div class="equation"><div class="equation-heading">Length-weighted mean over valid segments</div><div class="math-display" role="math" aria-label="Mean road UTCI equals the sum over valid segments of represented length times sampled UTCI, divided by the sum of represented length">Ū<sub>e,t</sub> = <span class="fraction"><span>∑<sub>j ∈ 𝒱e,t</sub> ℓ<sub>e,j</sub> U<sub>e,j,t</sub></span><span>∑<sub>j ∈ 𝒱e,t</sub> ℓ<sub>e,j</sub></span></span></div></div>
+            <div class="equation"><div class="equation-heading">Road data coverage</div><div class="math-display" role="math" aria-label="Coverage equals valid represented segment length divided by original road length">c<sub>e,t</sub> = <span class="fraction"><span>∑<sub>j ∈ 𝒱e,t</sub> ℓ<sub>e,j</sub></span><span>L<sub>e</sub></span></span></div><p class="equation-caption">The mean uses valid represented length; coverage uses the original road length. Missing coverage is not evidence of a cool road.</p></div>
+            <dl class="definition-list"><div><dt>e, j</dt><dd>Road record and sample segment.</dd></div><div><dt>ℓ<sub>e,j</sub></dt><dd>Length represented by segment <i>j</i>.</dd></div><div><dt>𝒱<sub>e,t</sub></dt><dd>Valid sample segments for road <i>e</i> at study time <i>t</i>.</dd></div><div><dt>U<sub>e,j,t</sub></dt><dd>UTCI sampled at the segment midpoint.</dd></div><div><dt>Ū<sub>e,t</sub>, c<sub>e,t</sub></dt><dd>Mean road UTCI and road data coverage fraction.</dd></div><div><dt>L<sub>e</sub></dt><dd>Original road length.</dd></div></dl>
+            <div class="table-wrap"><table><caption>Illustrative road–time values</caption><thead><tr><th scope="col">Road</th><th scope="col">Time</th><th scope="col">Mean UTCI</th><th scope="col">Coverage</th></tr></thead><tbody><tr><th scope="row">A</th><td>15:00</td><td>30°C</td><td>100%</td></tr><tr><th scope="row">B</th><td>15:00</td><td>35°C</td><td>100%</td></tr><tr><th scope="row">C</th><td>15:00</td><td>40°C</td><td>99%</td></tr></tbody></table></div>
+            <div class="stage-output"><span>Output</span><strong>Road–time UTCI table</strong><p>The shared input to network scenarios and policy comparisons.</p></div>
+          </article>
+
+          <article class="stage" id="networks" aria-labelledby="networks-title">
+            <div class="stage-label"><span class="stage-number">4</span>Thermal scenarios</div><div class="stage-title"><h3 id="networks-title">Apply four thresholds to the same road values</h3></div>
+            <p>Each scenario starts from the same intact cycling network. A valid road is constrained only when its mean UTCI is <strong>strictly above</strong> the selected threshold.</p>
+            <div class="threshold-grid"><div class="threshold"><strong>&gt;26°C</strong><span>Moderate+ heat stress</span></div><div class="threshold"><strong>&gt;32°C</strong><span>Strong+ heat stress</span></div><div class="threshold"><strong>&gt;38°C</strong><span>Very strong+ heat stress</span></div><div class="threshold"><strong>&gt;46°C</strong><span>Extreme heat stress</span></div></div>
+            <div class="equation"><div class="equation-heading">Threshold network</div><div class="math-display" role="math" aria-label="The threshold network equals the intact network excluding valid roads whose mean UTCI is strictly greater than threshold tau">G<sub>τ,t</sub> = G<sub>intact</sub> ∖ {e : Ū<sub>e,t</sub> &gt; τ}</div><p class="equation-caption">τ is the UTCI threshold; the exclusion rule applies to valid roads. G<sub>intact</sub> is the intact network and G<sub>τ,t</sub> is the network under that threshold scenario.</p></div>
+            <p>The exclusions are nested and use the same thermal-model output. Four thresholds do not require four thermal-model runs. Road exclusions do not accumulate across days, and threshold exclusions are not replaced with a fixed share of roads.</p>
+            <div class="threshold-example"><div class="example-heading"><div><h4>Threshold example</h4><p>Road UTCI: A = 30°C, B = 35°C, C = 40°C</p></div><span class="section-tag">Illustrative values</span></div><div class="threshold-controls" role="group" aria-label="Choose a threshold for the illustrative roads"><button type="button" data-threshold="26" aria-pressed="true">26°C</button><button type="button" data-threshold="32" aria-pressed="false">32°C</button><button type="button" data-threshold="38" aria-pressed="false">38°C</button><button type="button" data-threshold="46" aria-pressed="false">46°C</button></div><div class="example-roads"><div data-road="A" data-value="30" data-constrained="true"><span>A <small>30°C</small></span><i aria-hidden="true"></i><strong>Constrained</strong></div><div data-road="B" data-value="35" data-constrained="true"><span>B <small>35°C</small></span><i aria-hidden="true"></i><strong>Constrained</strong></div><div data-road="C" data-value="40" data-constrained="true"><span>C <small>40°C</small></span><i aria-hidden="true"></i><strong>Constrained</strong></div></div><p class="example-summary" id="threshold-summary" aria-live="polite">At UTCI &gt;26°C, roads A, B and C are constrained.</p></div>
+            <div class="stage-output"><span>Output</span><strong>Four networks per study time</strong><p>Each is evaluated against the intact network.</p></div>
+          </article>
+
+          <article class="stage" id="service" aria-labelledby="service-title">
+            <div class="stage-label"><span class="stage-number">5</span>Network &amp; travel service</div><div class="stage-title"><h3 id="service-title">Measure what the remaining network can provide</h3></div>
+            <p>Bring together the threshold networks, intact cycling network, population origins, weighted destinations and modelled origin–destination (OD) opportunities.</p>
+            <div class="network-measures"><div class="measure"><span>Connectivity</span><h4>How much remains connected?</h4><p>Measure the largest connected component and relative loss. Examine full degradation curves, their 80% / 50% / 20% points and the largest one-step drop.</p></div><div class="measure"><span>Key links</span><h4>Where does structure matter?</h4><p>Examine initial and dynamic unique links, marginal effects and overlap as the network changes.</p></div><div class="measure"><span>Destination access</span><h4>What can residents still reach?</h4><p>Measure weighted destinations within reach and population-weighted accessibility using consistent 10-, 15- and 20-minute budgets.</p></div><div class="measure"><span>Route opportunities</span><h4>Which routes vanish or lengthen?</h4><p>Track OD route loss and availability; calculate detour for routes that remain available. Each measure uses its corresponding denominator.</p></div></div>
+            <h4>Matched random references</h4><div class="parameter-strip"><div><strong>500</strong><span>Count-matched random exclusion sets</span></div><div><strong>500</strong><span>Approximately length-matched random exclusion sets</span></div></div>
+            <h4>Cross-city comparison and robustness</h4><p>Investigate city differences and enrichment. Test sensitivity to dates, grid choices, road aggregation and thermal assumptions, and compare with earlier heat indicators.</p>
+            <p class="method-context">Fixed-threshold scenarios and full degradation curves are separate analyses. OD inputs represent modelled opportunities.</p>
+            <div class="stage-output"><span>Output</span><strong>Change in connectivity, accessibility, route loss and detour</strong><p>Relative to the intact network and matched random road constraints.</p></div>
+          </article>
+        </section>
+
+        <section class="content-section" id="adaptation" aria-labelledby="adaptation-title">
+          <p class="eyebrow">Cooling &amp; adaptation</p><h2 id="adaptation-title">Cooling-plan evaluation</h2>
+          <p class="lead">Intervention scenarios assess whether feasible cooling measures improve thermal conditions and restore network access.</p>
+          <p class="body-copy">Candidate plans share a common set of feasible locations, with canopy as the primary intervention. Tree positions, spacing, width and heights are specified while retaining existing buildings and trees. Other feasible changes include shade structures and surface materials.</p>
+          <div class="budget-row"><div class="budget"><strong>1%</strong><span>Road-length limit<br>for a feasible plan</span></div><div class="budget"><strong>2%</strong><span>Road-length limit<br>for a feasible plan</span></div></div>
+          <div class="policy-principle"><h3>Fixed locations across study dates</h3><p>For each feasible plan, hold intervention sites fixed across study dates. Compare the original and modified city under the same weather, dates, study times and UTCI thresholds.</p></div>
+          <div class="paired-workflow"><div><span class="pair-label">Baseline</span><strong>Original city</strong><ol><li>Model local heat and road UTCI</li><li>Rebuild four networks</li><li>Evaluate service</li></ol></div><div><span class="pair-label">With plan</span><strong>Modified city</strong><ol><li>Model local heat and road UTCI</li><li>Rebuild four networks</li><li>Evaluate service</li></ol></div></div>
+          <p class="body-copy">For each intervention, stages 2–5 are repeated with the modified urban form to calculate its thermal and network effects.</p>
+          <h4>Evaluation measures</h4><div class="report-together"><span>UTCI change</span><b aria-hidden="true">+</b><span>Access / route recovery</span><b aria-hidden="true">+</b><span>Benefit per unit of construction</span></div>
+          <p class="method-context">Road-length limits specify intervention extent; they do not represent monetary costs.</p>
+        </section>
+
+        <section class="content-section" id="project" aria-labelledby="project-title">
+          <p class="eyebrow">Project information</p><h2 id="project-title">HeatNet</h2><div class="about-grid"><div><p>Research on low-traffic-stress cycling networks under urban heat, connecting local thermal modelling, network service and climate adaptation.</p><a class="text-link" href="https://github.com/scholarhaozheng" target="_blank" rel="noopener">Hao Zheng · Research profile</a></div><dl class="about-details"><div><dt>Researcher</dt><dd>Hao Zheng</dd></div><div><dt>Study scope</dt><dd>23 European cities</dd></div><div><dt>Weather year</dt><dd>2024</dd></div><div><dt>Status</dt><dd>Research design · planned scenario analysis</dd></div></dl></div>
+          <h4 class="references-heading">Background references</h4><div class="reference-list"><a href="https://umep-dev.github.io/solweig/physics/tmrt/" target="_blank" rel="noopener"><strong>SOLWEIG</strong><span>Mean radiant temperature and radiation modelling</span></a><a href="https://climate.copernicus.eu/esotc/2024/about-data" target="_blank" rel="noopener"><strong>Copernicus</strong><span>European State of the Climate 2024 · data and methods</span></a><a href="https://doi.org/10.1007/s00484-011-0454-1" target="_blank" rel="noopener"><strong>Bröde et al.</strong><span>Operational procedure for the Universal Thermal Climate Index</span></a><a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature" target="_blank" rel="noopener"><strong>USGS</strong><span>Landsat Collection 2 Surface Temperature</span></a></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#">Heat<span>Net</span></a><p>Cycling networks under heat stress.</p><p class="copyright">© 2026 Hao Zheng. All rights reserved.</p></footer>
+  <dialog id="framework-dialog" aria-labelledby="framework-dialog-title"><div class="framework-dialog-toolbar"><h2 id="framework-dialog-title">HeatNet · Research framework</h2><div class="framework-dialog-actions"><button type="button" data-zoom-button="fit" aria-pressed="true">Fit</button><button type="button" data-zoom-button="detail" aria-pressed="false">Detail</button><a class="figure-file-link" href="assets/heatnet-framework.svg" target="_blank" rel="noopener">Open figure</a><button id="close-framework" class="dialog-close" type="button" aria-label="Close framework">×</button></div></div><div class="framework-dialog-scroll" data-zoom="fit" tabindex="0" aria-label="Scrollable research framework"><img src="assets/heatnet-framework.svg" width="1440" height="1040" alt="HeatNet research framework showing the link from local heat to road exposure and network service, with a fixed cooling-plan feedback loop."></div></dialog>
+</body>
+</html>
