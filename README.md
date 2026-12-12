@@ -63,6 +63,10 @@ Cooling scenarios prioritize canopy interventions and also consider feasible sha
 
 For each feasible plan, hold intervention locations fixed across study dates. The comparison holds weather, dates, study times and UTCI thresholds constant, then recalculates stages 2–5 for the original and modified urban form.
 
+<a href="docs/assets/heatnet-cooling.svg"><img src="docs/assets/heatnet-cooling.svg" alt="Paired schematic street sections: the existing street and a canopy intervention share the same buildings and solar direction. Changed shade and radiation are recalculated before MRT, UTCI and network service are evaluated." width="100%"></a>
+
+*Canopy intervention schematic; thermal and network effects require recalculation.*
+
 Evaluation measures include UTCI change, access and route recovery, and benefit per unit of construction. Road length is a construction constraint rather than a monetary cost estimate.
 
 ## Study status

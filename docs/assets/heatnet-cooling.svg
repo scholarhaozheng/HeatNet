@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="cooling-title cooling-desc">
+<title id="cooling-title">Canopy intervention</title><desc id="cooling-desc">Paired schematic street sections with identical buildings, ground and cyclist geometry. The intervention adds a tree at a fixed location. Parallel sunlight has the same direction in both sections. Canopy shade is projected geometrically onto the street. Radiation, MRT, UTCI and network service are evaluated under matched conditions.</desc>
+<defs>
+ <pattern id="section-hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="m-1 1 2-2M0 5l5-5m-1 6 2-2" stroke="#aeb8ad" stroke-width=".6"/></pattern>
+ <marker id="solar-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="m1 1 5 2.5L1 6" fill="none" stroke="#b25736" stroke-width="1"/></marker>
+ <marker id="flow-tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="m1 1 4 2-4 2" fill="none" stroke="#356b65" stroke-width="1"/></marker>
+ <clipPath id="crown-clip"><ellipse cx="191.0" cy="115.0" rx="40.0" ry="35.0"/></clipPath>
+ 
+  <g id="street-section">
+    <path d="M90 58 174 226H90Z" fill="#e6e8e2"/>
+    <path d="M0 226H528" stroke="#20332e" stroke-width="2"/>
+    <path d="M0 244H528" stroke="#87958e" stroke-width="1"/>
+    <path d="M0 229H218M400 229H528M218 226v6h182v-6" fill="none" stroke="#8d9b93" stroke-width="1"/>
+    <path d="M0 247h528" stroke="#d7ddd6" stroke-width="1"/>
+    <g fill="#f0f1eb" stroke="#52665b" stroke-width="1.3">
+      <path d="M0 58H90V226H0Z"/>
+      <path d="M430 85H528V226H430Z"/>
+    </g>
+    <g fill="url(#section-hatch)" stroke="#52665b" stroke-width="1">
+      <path d="M0 58H90v7H0ZM0 114H90v5H0ZM0 170H90v5H0ZM0 220H90v6H0Z"/>
+      <path d="M430 85H528v7H430ZM430 148H528v5H430ZM430 220H528v6H430Z"/>
+    </g>
+    <path d="M8 65v49m0 5v51m0 5v45M82 65v49m0 5v51m0 5v45M438 92v56m0 5v67M520 92v56m0 5v67" stroke="#8b9b90" stroke-width="1"/>
+    <path d="M28 80h34v23H28ZM28 135h34v23H28ZM28 188h34v22H28ZM456 111h46v25H456ZM456 173h46v31H456Z" fill="#fcfcf8" stroke="#b2beb4" stroke-width=".8"/>
+    <path d="M45 80v23m0 32v23m0 30v22M479 111v25m0 37v31" stroke="#b2beb4" stroke-width=".7"/>
+    <g transform="translate(270 217)" fill="none" stroke="#20332e" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="-18" cy="0" r="8.5"/><circle cx="19" cy="0" r="8.5"/>
+      <path d="m-18 0 10-17L4 0h-22M-8-17H10L4 0m15 0-9-24h6M-12-19h9"/>
+      <path d="m-1-25-10 5 10 10-1 11M-1-25l11 6 6-2" stroke-width="2"/>
+      <circle cx="2" cy="-32" r="4" fill="#fcfcf8" stroke-width="1.4"/>
+    </g>
+    <path d="M223 240h18m15 0h18m15 0h18m15 0h18m15 0h18m15 0h18" stroke="#a5b3aa" stroke-width=".8"/>
+  </g>
+
+</defs>
+<rect width="1200" height="640" fill="#fcfcf8"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#20332e">
+ <text x="48" y="52" font-size="32" font-weight="600" letter-spacing="-.7">Canopy intervention</text>
+ <text x="48" y="83" font-size="18" fill="#607268">A fixed tree location changes the local radiation environment.</text>
+ <path d="M48 105H1152" stroke="#cfd8ce" stroke-width="1"/>
+ <text x="48" y="136" font-size="23" font-weight="600">Baseline</text>
+ <text x="624" y="136" font-size="23" font-weight="600">With canopy</text>
+ <text x="48" y="159" font-size="16" fill="#607268">Existing urban form</text>
+ <text x="624" y="159" font-size="16" fill="#607268">Same buildings, street and solar direction</text>
+ <g transform="translate(48 175)"><g class="section-geometry">
+ 
+ <use href="#street-section"/>
+ 
+ <g class="solar-rays" fill="none" stroke="#b25736" stroke-width="1.25" marker-end="url(#solar-tip)">
+   <path d="M135 7L241.500 220.000"/>
+   <path d="M252 7l106.5 213"/>
+ </g>
+ <path d="M122 8l-7-7m8 18h-10m21-20v-9" fill="none" stroke="#d8b27a" stroke-width="1"/>
+</g></g>
+ <g transform="translate(624 175)"><g class="section-geometry">
+ <path d="M154.354 129.029 202.839 226.000H290.161L227.646 100.971Z" fill="#dce7dc" opacity=".8"/>
+ <use href="#street-section"/>
+ <g id="canopy-intervention">
+ <path d="M202.839 226H290.161" stroke="#356b65" stroke-width="4"/>
+ <path d="M188 226v-77m6 77v-77M181 226l10-6 10 6" fill="none" stroke="#526b56" stroke-width="1.6"/>
+ <ellipse cx="191" cy="115" rx="40" ry="35" fill="#e1e9dc" stroke="#526b56" stroke-width="1.5"/>
+ <g clip-path="url(#crown-clip)" fill="none" stroke="#7c9578" stroke-width=".85" stroke-linecap="round">
+   <path d="M191 151V91m0 52-20-20-7-23m27 35 23-22 6-18m-29 31-13-22m13 13 13-27m-30 36-16-1m52-8 17-2m-49-9-13-4m39-1 13-1"/>
+   <path d="m161 112 9-9m-8 26 10-4m3-30 9 2m25-10 5 8m5 30 9 5m-30 10 8 6m-20-6-10 6" stroke="#a1b29a"/>
+ </g>
+ <path d="M146 58h25l11 22" fill="none" stroke="#526b56" stroke-width=".9"/>
+ <text x="142" y="54" text-anchor="end" font-size="16" fill="#356b65">Added canopy</text>
+</g>
+ <g class="solar-rays" fill="none" stroke="#b25736" stroke-width="1.25" marker-end="url(#solar-tip)">
+   <path d="M135 7L173.305 83.611"/>
+   <path d="M252 7l106.5 213"/>
+ </g>
+ <path d="M122 8l-7-7m8 18h-10m21-20v-9" fill="none" stroke="#d8b27a" stroke-width="1"/>
+</g></g>
+ <path d="M600 121V435" stroke="#e1e6de" stroke-width="1"/>
+ <g font-size="16" fill="#607268"><path d="M48 451h26" stroke="#b25736" stroke-width="1.4" marker-end="url(#solar-tip)"/><text x="84" y="457">Incident sunlight</text><path d="M648 451h26" stroke="#356b65" stroke-width="4"/><text x="684" y="457">Canopy shade on the street</text></g>
+ <path d="M48 484H1152" stroke="#cfd8ce" stroke-width="1"/>
+ <g font-size="18" font-weight="500">
+ <text x="48" y="524">Urban form</text>
+ <text x="264" y="524">Shade &amp; radiation</text>
+ <text x="542" y="524">Recalculate MRT / UTCI</text>
+ <text x="884" y="524">Road &amp; network service</text>
+ </g>
+ <g fill="none" stroke="#356b65" stroke-width="1.2" marker-end="url(#flow-tip)"><path d="M176 517h57"/><path d="M447 517h61"/><path d="M788 517h64"/></g>
+ <path d="M48 553H1152" stroke="#cfd8ce" stroke-width="1"/>
+ <text x="48" y="588" font-size="17" fill="#52685d">Fixed sites · Same weather, dates, times and UTCI thresholds</text>
+ <text x="1152" y="620" text-anchor="end" font-size="15" fill="#607268">Research schematic</text>
+</g></svg>

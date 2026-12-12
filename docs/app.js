@@ -1,12 +1,6 @@
 (() => {
   'use strict';
-  const illustration = document.querySelector('.network-figure');
-  document.querySelectorAll('[data-mode]').forEach((button) => {
-    button.addEventListener('click', () => {
-      illustration.dataset.view = button.dataset.mode;
-      document.querySelectorAll('[data-mode]').forEach((control) => control.setAttribute('aria-pressed', String(control === button)));
-    });
-  });
+  document.documentElement.classList.add('js');
 
   const chapterLinks = [...document.querySelectorAll('.page-index nav a')];
   const sections = chapterLinks.map((link) => document.getElementById(link.hash.slice(1))).filter(Boolean);
@@ -70,7 +64,14 @@
     document.body.style.overflow = '';
   };
   document.querySelectorAll('[data-open-framework]').forEach((button) => {
-    button.addEventListener('click', () => {
+    button.addEventListener('click', (event) => {
+      event.preventDefault();
+      const sourceImage = document.querySelector('.framework-image img');
+      const selectedSource = sourceImage.currentSrc || sourceImage.src;
+      const dialogImage = frameworkScroll.querySelector('img');
+      dialogImage.src = selectedSource;
+      frameworkScroll.dataset.layout = selectedSource.includes('-mobile.svg') ? 'portrait' : 'landscape';
+      dialog.querySelector('.figure-file-link').href = selectedSource;
       setFrameworkZoom('fit');
       dialog.showModal();
       document.body.style.overflow = 'hidden';

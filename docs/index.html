@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#112c29">
+  <meta name="theme-color" content="#fafbf8">
   <title>HeatNet · Cycling networks under heat stress</title>
   <meta name="description" content="HeatNet studies urban heat, cycling-network connectivity, destination access and cooling interventions across 23 European cities.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="#" aria-label="HeatNet home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>Heat<span>Net</span></a>
+    <a class="brand" href="#" aria-label="HeatNet home"><svg class="brand-symbol" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 5v22M5 16h22M27 5v22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 16h12v11" fill="none" stroke="#b25736" stroke-width="3"/><circle cx="5" cy="16" r="3" fill="currentColor"/><circle cx="27" cy="16" r="3" fill="currentColor"/></svg>Heat<span>Net</span></a>
     <nav aria-label="Main navigation"><a href="#overview">Overview</a><a href="#framework">Framework</a><a href="#workflow">Methods</a><a href="#adaptation">Adaptation</a></nav>
     <span class="header-project">Hao Zheng</span>
   </header>
@@ -21,59 +21,16 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow light"><span class="small-rule" aria-hidden="true"></span>Urban climate &amp; cycling networks</p>
+          <p class="eyebrow light">Urban climate &amp; cycling networks</p>
           <h1 id="hero-title"><span>Cycling networks</span><em>under heat stress.</em></h1>
           <p class="hero-description">HeatNet examines how local heat exposure affects cycling-network connectivity, access to destinations and the benefits of urban cooling.</p>
           <div class="hero-actions"><a class="button button-accent" href="#workflow">Study methods</a><a class="button button-quiet" href="#framework">Research framework</a></div>
           <div class="project-signature"><span class="signature-line" aria-hidden="true"></span>A research project by Hao Zheng</div>
         </div>
         <figure class="network-figure" data-view="heat">
-          <div class="figure-topline"><span>Urban heat and connectivity</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M5.6 18.4 18.4 5.6"/></svg></div>
-          <svg class="city-network" viewBox="0 0 600 470" role="img" aria-labelledby="network-title network-description">
-            <title id="network-title">Cycling-network schematic</title>
-            <desc id="network-description">Schematic streets showing thermal conditions and network connections.</desc>
-            <defs>
-              <pattern id="dot-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#54756c" opacity=".25"/></pattern>
-              <radialGradient id="heat-glow"><stop offset="0" stop-color="#f3975c" stop-opacity=".38"/><stop offset="1" stop-color="#f3975c" stop-opacity="0"/></radialGradient>
-              <radialGradient id="cool-glow"><stop offset="0" stop-color="#86c5a5" stop-opacity=".18"/><stop offset="1" stop-color="#86c5a5" stop-opacity="0"/></radialGradient>
-              <linearGradient id="river-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#345f58"/><stop offset="1" stop-color="#244941"/></linearGradient>
-            </defs>
-            <rect x="0" y="0" width="600" height="470" fill="url(#dot-grid)"/>
-            <circle class="heat-atmosphere" cx="365" cy="172" r="190" fill="url(#heat-glow)"/>
-            <circle cx="157" cy="319" r="165" fill="url(#cool-glow)"/>
-            <path class="river" d="M-20 370C85 395 115 255 222 292S347 414 405 333 483 278 620 300" fill="none" stroke="url(#river-fill)" stroke-width="29"/>
-            <g class="city-blocks" fill="#315047" stroke="#477063" stroke-width=".7" opacity=".68">
-              <path d="m70 80 67-9 8 50-58 14zM159 70l68-9 11 48-66 11zM250 64l62 8-2 38-58-1zM335 76l62 13-12 39-55-11zM418 99l56 27-20 31-55-19zM491 147l45 35-26 31-42-35z"/>
-              <path d="m85 157 62-15 11 56-57 23zM177 140l60-12 13 54-68 13zM260 128l48 3 1 57-40-3zM331 138l45 7-8 52-40-5zM397 160l46 20-20 42-40-13zM461 195l42 29-21 42-46-28z"/>
-              <path d="m104 244 58-23 15 39-53 28zM192 218l62-17 12 52-60 12zM284 211l54 8-13 54-40-12zM359 223l50 16-28 51-41-15zM433 260l40 25-14 28-46-15zM496 269l37 13 8 53-52-11z"/>
-              <path d="m76 329 38-17 24 37-37 32zM140 306l40-22 32 34-43 39zM194 347l37-39 36 29-21 42zM274 355l36-40 40 23-30 47zM348 373l29-27 35 15-14 33zM425 362l25-27 49 15-13 39z"/>
-            </g>
-            <g class="street-base" fill="none" stroke="#678376" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M47 71 157 50 244 43 327 57 409 77 487 116 558 171M52 149 164 128 247 117 320 124 390 144 460 172 531 223M78 235 174 207 263 191 319 206 375 211 434 245 495 278 557 300M85 303 186 273 278 281 334 300 397 324 475 337 550 359M101 398 157 366 218 392 267 403 328 405 412 413 499 405"/>
-              <path d="M50 62 65 155 85 230 103 294 119 346 148 393M146 42 163 129 174 207 187 273 220 332 218 392M237 34 247 117 263 191 277 280 277 340 267 403M328 44 320 124 319 206 334 300 366 347 328 405M411 63 390 144 375 211 397 324 412 413M495 102 460 172 434 245 475 337 499 405M561 159 531 223 495 278 550 359"/>
-              <path d="m164 128 99 63 112 20 100 126M65 155l109 52 103 73 120 44M247 117l143 27 44 101M103 294l84-21 147 27"/>
-            </g>
-            <g class="connection-lines" fill="none" stroke="#a3d5a5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M85 230 174 207 263 191 319 206 375 211 434 245 495 278"/>
-              <path d="M163 129 174 207 187 273 220 332M247 117 263 191 277 280 334 300 397 324 475 337M319 206 320 124 390 144M375 211 390 144 460 172"/>
-            </g>
-            <g class="heat-lines" fill="none" stroke-linecap="round" stroke-linejoin="round">
-              <path stroke="#f3a46c" stroke-width="5.4" d="M263 191 319 206 375 211 434 245M247 117 320 124 390 144 460 172M319 206 320 124M375 211 390 144"/>
-              <path stroke="#d37650" stroke-width="4.3" d="M327 57 409 77 487 116M390 144 409 77M460 172 487 116M434 245 460 172"/>
-              <path stroke="#ddad74" stroke-width="4.3" d="M263 191 247 117 244 43M263 191 277 280 334 300M375 211 397 324M434 245 495 278"/>
-            </g>
-            <g class="network-nodes" stroke="#16332d" stroke-width="3">
-              <circle cx="174" cy="207" r="8" fill="#c5e7b7"/><circle cx="263" cy="191" r="9" fill="#e9b97d"/><circle cx="375" cy="211" r="9" fill="#f6b580"/><circle cx="397" cy="324" r="8" fill="#c5e7b7"/><circle cx="220" cy="332" r="7" fill="#c5e7b7"/>
-            </g>
-            <g class="figure-callout"><path d="m173 207-31-34H47"/><circle cx="173" cy="207" r="15"/><text x="47" y="160">CONNECTIONS</text></g>
-            <g class="figure-callout heat-callout"><path d="m376 211 56-19h112"/><circle cx="376" cy="211" r="16"/><text x="448" y="181">URBAN HEAT</text></g>
-            <g class="north-mark" fill="none" stroke="#829b8f" stroke-width="1"><path d="M550 49v31m-5-20 5-11 5 11"/><circle cx="550" cy="65" r="23"/></g>
-          </svg>
-          <div class="figure-controls" role="group" aria-label="Network layers">
-            <button type="button" data-mode="heat" aria-pressed="true"><span class="control-dot warm" aria-hidden="true"></span><span>Thermal conditions</span></button>
-            <button type="button" data-mode="network" aria-pressed="false"><span class="control-dot cool" aria-hidden="true"></span><span>Network connections</span></button>
-          </div>
-          <figcaption><span>Schematic street network</span></figcaption>
+          <div class="figure-topline"><span>Heat exposure at street level</span></div>
+          <div class="city-map"><picture><source media="(max-width: 1100px)" srcset="assets/heatnet-city-mobile.svg" width="420" height="440"><img src="assets/heatnet-city.svg" width="900" height="740" alt="Illustrative urban plan with detailed building footprints, tree canopies and a cycling network. Selected streets show local thermal exposure; destination symbols identify opportunities for access." fetchpriority="high"></picture></div>
+          <figcaption>Urban form, local exposure and network connections.</figcaption>
         </figure>
       </div>
       <div class="hero-stats" aria-label="Study design at a glance"><div><strong>23 cities</strong><span>European cycling networks</span></div><div><strong>2024</strong><span>Weather conditions</span></div><div><strong>5 stages</strong><span>Weather to network service</span></div><div><strong>4 thresholds</strong><span>UTCI heat-stress scenarios</span></div></div>
@@ -104,9 +61,9 @@
           <div class="framework-heading"><div><h2 id="framework-title">From heat exposure<br><em>to network service.</em></h2><p>Local thermal conditions are aggregated to roads and used to assess network service. Cooling interventions modify urban form before thermal conditions and network effects are recalculated.</p></div></div>
           <figure class="framework-frame">
             <div class="framework-canvas">
-              <button class="framework-image" type="button" data-open-framework aria-label="Enlarge the HeatNet research framework"><picture><source media="(max-width: 700px)" srcset="assets/heatnet-framework-mobile.svg" width="600" height="2000"><img src="assets/heatnet-framework.svg" width="1440" height="1040" alt="Conceptual HeatNet framework: screen study dates, model local heat, aggregate grid UTCI to roads, construct threshold networks and evaluate connectivity, access and routes. A fixed cooling plan updates urban form before stages two to five are repeated." loading="lazy"></picture></button>
+              <a class="framework-image" href="assets/heatnet-framework.svg" data-open-framework aria-label="Enlarge the HeatNet research framework"><picture><source media="(max-width: 1100px)" srcset="assets/heatnet-framework-mobile.svg" width="420" height="1910"><img src="assets/heatnet-framework.svg" width="1200" height="930" alt="Conceptual HeatNet framework: screen study dates, model local heat, aggregate grid UTCI to roads, construct threshold networks and evaluate connectivity, access and routes. A fixed cooling plan updates urban form before stages two to five are repeated." loading="lazy"></picture></a>
             </div>
-            <figcaption><span>HeatNet research framework</span><button type="button" data-open-framework>Enlarge figure</button></figcaption>
+            <figcaption><span>HeatNet research framework</span><a href="assets/heatnet-framework.svg" data-open-framework>Enlarge figure</a></figcaption>
           </figure>
         </section>
 
@@ -180,7 +137,10 @@
           <p class="body-copy">Candidate plans share a common set of feasible locations, with canopy as the primary intervention. Tree positions, spacing, width and heights are specified while retaining existing buildings and trees. Other feasible changes include shade structures and surface materials.</p>
           <div class="budget-row"><div class="budget"><strong>1%</strong><span>Road-length limit<br>for a feasible plan</span></div><div class="budget"><strong>2%</strong><span>Road-length limit<br>for a feasible plan</span></div></div>
           <div class="policy-principle"><h3>Fixed locations across study dates</h3><p>For each feasible plan, hold intervention sites fixed across study dates. Compare the original and modified city under the same weather, dates, study times and UTCI thresholds.</p></div>
-          <div class="paired-workflow"><div><span class="pair-label">Baseline</span><strong>Original city</strong><ol><li>Model local heat and road UTCI</li><li>Rebuild four networks</li><li>Evaluate service</li></ol></div><div><span class="pair-label">With plan</span><strong>Modified city</strong><ol><li>Model local heat and road UTCI</li><li>Rebuild four networks</li><li>Evaluate service</li></ol></div></div>
+          <figure class="cooling-figure">
+            <picture><source media="(max-width: 1100px)" srcset="assets/heatnet-cooling-mobile.svg" width="420" height="930"><img src="assets/heatnet-cooling.svg" width="1200" height="640" alt="Paired schematic street sections compare existing urban form with a fixed canopy intervention under the same weather. Shade and radiation are recalculated before UTCI and network service are evaluated." loading="lazy"></picture>
+            <figcaption><span>A paired comparison of urban form.</span><a href="assets/heatnet-cooling.svg" target="_blank" rel="noopener">Open figure</a></figcaption>
+          </figure>
           <p class="body-copy">For each intervention, stages 2–5 are repeated with the modified urban form to calculate its thermal and network effects.</p>
           <h4>Evaluation measures</h4><div class="report-together"><span>UTCI change</span><b aria-hidden="true">+</b><span>Access / route recovery</span><b aria-hidden="true">+</b><span>Benefit per unit of construction</span></div>
           <p class="method-context">Road-length limits specify intervention extent; they do not represent monetary costs.</p>
@@ -194,6 +154,6 @@
     </div>
   </main>
   <footer class="site-footer"><a class="brand" href="#">Heat<span>Net</span></a><p>Cycling networks under heat stress.</p><p class="copyright">© 2026 Hao Zheng. All rights reserved.</p></footer>
-  <dialog id="framework-dialog" aria-labelledby="framework-dialog-title"><div class="framework-dialog-toolbar"><h2 id="framework-dialog-title">HeatNet · Research framework</h2><div class="framework-dialog-actions"><button type="button" data-zoom-button="fit" aria-pressed="true">Fit</button><button type="button" data-zoom-button="detail" aria-pressed="false">Detail</button><a class="figure-file-link" href="assets/heatnet-framework.svg" target="_blank" rel="noopener">Open figure</a><button id="close-framework" class="dialog-close" type="button" aria-label="Close framework">×</button></div></div><div class="framework-dialog-scroll" data-zoom="fit" tabindex="0" aria-label="Scrollable research framework"><img src="assets/heatnet-framework.svg" width="1440" height="1040" alt="HeatNet research framework showing the link from local heat to road exposure and network service, with a fixed cooling-plan feedback loop."></div></dialog>
+  <dialog id="framework-dialog" aria-labelledby="framework-dialog-title"><div class="framework-dialog-toolbar"><h2 id="framework-dialog-title">HeatNet · Research framework</h2><div class="framework-dialog-actions"><button type="button" data-zoom-button="fit" aria-pressed="true">Fit</button><button type="button" data-zoom-button="detail" aria-pressed="false">Detail</button><a class="figure-file-link" href="assets/heatnet-framework.svg" target="_blank" rel="noopener">Open figure</a><button id="close-framework" class="dialog-close" type="button" aria-label="Close framework">×</button></div></div><div class="framework-dialog-scroll" data-zoom="fit" tabindex="0" aria-label="Scrollable research framework"><img src="assets/heatnet-framework.svg" width="1200" height="930" alt="HeatNet research framework showing the link from local heat to road exposure and network service, with a fixed cooling-plan feedback loop."></div></dialog>
 </body>
 </html>
