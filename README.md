@@ -63,15 +63,15 @@ Cooling scenarios prioritize canopy interventions and also consider feasible sha
 
 For each feasible plan, hold intervention locations fixed across study dates. The comparison holds weather, dates, study times and UTCI thresholds constant, then recalculates stages 2–5 for the original and modified urban form.
 
-<a href="docs/assets/heatnet-cooling.svg"><img src="docs/assets/heatnet-cooling.svg" alt="Paired schematic street sections: the existing street and a canopy intervention share the same buildings and solar direction. Changed shade and radiation are recalculated before MRT, UTCI and network service are evaluated." width="100%"></a>
+<a href="docs/assets/heatnet-cooling.svg"><img src="docs/assets/heatnet-cooling.svg" alt="The added tree shades part of the street. HeatNet models how the change in radiation affects heat exposure along the cycling route." width="100%"></a>
 
-*Canopy intervention schematic; thermal and network effects require recalculation.*
+*Schematic comparison of the same street with and without added canopy.*
 
 Evaluation measures include UTCI change, access and route recovery, and benefit per unit of construction. Road length is a construction constraint rather than a monetary cost estimate.
 
 ## Study status
 
-Research design with planned scenario analyses. Road values in the threshold example are illustrative.
+Research design with planned scenario analyses. Road values in the [interactive threshold example](https://scholarhaozheng.github.io/HeatNet/#threshold-example) are illustrative.
 
 ## Background references
 

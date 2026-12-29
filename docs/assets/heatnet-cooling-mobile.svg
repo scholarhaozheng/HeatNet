@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="930" viewBox="0 0 420 930" role="img" aria-labelledby="cooling-title cooling-desc">
-<title id="cooling-title">Canopy intervention</title><desc id="cooling-desc">Paired schematic street sections with identical buildings, ground and cyclist geometry. The intervention adds a tree at a fixed location. Parallel sunlight has the same direction in both sections. Canopy shade is projected geometrically onto the street. Radiation, MRT, UTCI and network service are evaluated under matched conditions.</desc>
+<title id="cooling-title">Canopy intervention</title><desc id="cooling-desc">Under the same weather conditions, the added tree shades part of the street and changes the radiation reaching a cyclist. HeatNet uses the resulting mean radiant temperature (MRT) to estimate heat exposure along the road with the Universal Thermal Climate Index (UTCI).</desc>
 <defs>
  <pattern id="section-hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="m-1 1 2-2M0 5l5-5m-1 6 2-2" stroke="#aeb8ad" stroke-width=".6"/></pattern>
  <marker id="solar-tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="m1 1 5 2.5L1 6" fill="none" stroke="#b25736" stroke-width="1"/></marker>
